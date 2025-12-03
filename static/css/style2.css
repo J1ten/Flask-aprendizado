@@ -1,0 +1,161 @@
+/* static/css/style.css */
+ 
+/* --- Configurações Gerais --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ 
+/* Títulos e Links de Cabeçalho */
+h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+ 
+a {
+    text-decoration: none;
+    color: #3498db;
+    transition: 0.3s;
+}
+ 
+a:hover {
+    color: #2980b9;
+}
+ 
+/* Links que parecem cabeçalhos */
+h3 a {
+    color: #2c3e50;
+    font-weight: bold;
+}
+ 
+h3 a:hover {
+    color: #34495e;
+}
+ 
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+ 
+/* --- Tabelas (Lista de Funcionários) --- */
+table {
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Para arredondar as bordas da tabela */
+    margin-bottom: 20px;
+}
+ 
+thead {
+    background-color: #3498db;
+    color: white;
+}
+ 
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+ 
+/* Efeito Zebrado nas linhas */
+tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+ 
+tbody tr:hover {
+    background-color: #e1f5fe; /* Destaque ao passar o mouse */
+}
+ 
+/* --- Formulários (Adicionar Funcionário) --- */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+ 
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+    margin-top: 10px;
+}
+ 
+input[type="text"],
+input[type="number"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-bottom: 15px; /* Espaço entre os inputs */
+    outline: none;
+    transition: border 0.3s;
+}
+ 
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #3498db;
+}
+ 
+/* --- Botões --- */
+input[type="submit"], button {
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+    text-align: center;
+}
+ 
+input[type="submit"]:hover, button:hover {
+    background-color: #219150;
+}
+ 
+/* Botão de adicionar na home (que é um link dentro de um button) */
+button a {
+    color: white;
+    text-decoration: none;
+    display: block; /* Ocupa todo o botão */
+}
+button a:hover {
+    color: white;
+}
+ 
+/* --- Mensagens de Alerta (Flash) --- */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+}
+ 
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
